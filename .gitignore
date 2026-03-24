@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.csv
+*.xlsx
+*.xls
+*.json
+data/
+.env
