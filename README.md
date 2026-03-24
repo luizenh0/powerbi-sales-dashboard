@@ -28,7 +28,7 @@ Painel principal desenhado para responder a perguntas estratégicas rapidamente.
 * **Performance Geográfica:** Mapa interativo cruzando o volume de vendas por região e Gráfico de Barras detalhando resultados por planta industrial.
 * **Tendência Temporal:** Gráfico de área sobreposto indicando a evolução de vendas mês a mês.
 
-![Visão Geral do Dashboard de Vendas (Overview)](img\sales_overview.png)
+![Visão Geral do Dashboard de Vendas (Overview)](img/sales_overview.png)
 *Figura 1: Visão Geral do Dashboard de Vendas (Overview)*
 
 ### 2. Sales Detail (Drill-Through Granular)
@@ -37,7 +37,7 @@ Página de detalhamento acessada via recurso de *Drill-through*, ideal para inve
 
 * Tabela granular contendo informações a nível de transação: ID do Cliente, Produto, Zona Geográfica e cálculos linha a linha de Custos e Margem de cada operação.
 
-![Sales Detail - Detalhamento Granular](img\sales_detail.png)
+![Sales Detail - Detalhamento Granular](img/sales_detail.png)
 *Figura 2: Página de Detalhes Granulares das Transações*
 
 ### 3. Interatividade Avançada e UX/UI
@@ -47,7 +47,7 @@ A arquitetura do dashboard prioriza a fluidez na navegação e o aproveitamento 
 * **Tooltips Personalizadas (Dicas de Ferramenta):** Painéis dinâmicos que aparecem ao passar o mouse sobre os gráficos, oferecendo uma segunda camada de dados detalhados (como o overview mensal) sem a necessidade de mudar de tela.
 * **Menus Flutuantes e Padronização:** Sistema de filtros e navegação lateral que otimizam o espaço da tela principal e uso consistente de ícones para facilitar a leitura.
 
-![UX/UI - Destaque para Tooltips](img\tooltips.png)
+![UX/UI - Destaque para Tooltips](img/tooltips.png)
 *Figura 3: Destaque para as Tooltips Personalizadas e sobreposição de telas de análise*
 
 ## 📂 Acesso ao Projeto
